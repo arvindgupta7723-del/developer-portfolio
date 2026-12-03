@@ -1,6 +1,7 @@
 {
-  "userId": 1,
   "id": 1,
-  "title": "Sample API Response",
-  "body": "This is sample JSON data for the Developer Portfolio project."
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "website": "hildegard.org"
 }
