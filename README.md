@@ -1,38 +1,30 @@
-# Developer Portfolio
-
-**Arvind Gupta**  
-B.Tech CSE Core  
-K.R. Mangalam University  
-Batch: 2026-2030
+# Beginner Developer Ecosystem Portfolio
 
 ## About Me
-I am a first-year CSE student interested in programming and technology.
+I am a B.Tech Computer Science Engineering student interested in software development, Linux, Python, Git and API integration.
 
-## Capstone Project
-This repository contains my semester learning work and project evidence.
-
-## Lab Work
-- Q1: Linux Commands and System Documentation
-- Q2: Shell Scripts
-- Q3: API Interaction
-- Q4: Developer Portfolio and Learning Roadmap
+## Project Overview
+This portfolio demonstrates the technical skills developed throughout the semester.
 
 ## Repository Structure
-- Linux/
-- ShellScripts/
-- API/
-- Portfolio/
-- Screenshots/
 
-## Technical Skills
-- Python
-- C Programming
-- HTML and CSS
-- Linux
+- Linux: Linux commands and system documentation
+- ShellScripts: Bash automation scripts
+- API: Python API interaction and JSON response
+- Portfolio: Professional resume and learning roadmap
+- Screenshots: Supporting evidence of practical work
+
+## Skills Demonstrated
+
+- Linux Command Line
+- Bash Scripting
+- Python Programming
+- REST API Interaction
 - Git and GitHub
+- Markdown Documentation
 
-## Career Goals
-To improve my programming skills and build practical projects.
+## Career Goal
+To become a skilled software developer by continuously learning and building practical projects.
 
-## Author
-Arvind Gupta
+## Conclusion
+This repository represents my learning journey and technical development throughout the semester.
